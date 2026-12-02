@@ -1180,3 +1180,39 @@ month,thread_id,total_posts,kind,name,n
 2026-11,50338728,231,skill,Vertex AI,1
 2026-11,50338728,231,skill,XGBoost/LightGBM,1
 2026-11,50338728,231,skill,scikit-learn,1
+2026-12,50716606,68,role,_any_data_role,10
+2026-12,50716606,68,role,data_scientist,2
+2026-12,50716606,68,role,ml_engineer,8
+2026-12,50716606,68,skill,AI agents,15
+2026-12,50716606,68,skill,AWS,12
+2026-12,50716606,68,skill,Airflow,1
+2026-12,50716606,68,skill,Azure,2
+2026-12,50716606,68,skill,CI/CD,2
+2026-12,50716606,68,skill,Databricks,2
+2026-12,50716606,68,skill,Docker,3
+2026-12,50716606,68,skill,GCP,4
+2026-12,50716606,68,skill,GenAI,5
+2026-12,50716606,68,skill,Hugging Face,2
+2026-12,50716606,68,skill,Java,1
+2026-12,50716606,68,skill,Kafka,2
+2026-12,50716606,68,skill,Kubernetes,7
+2026-12,50716606,68,skill,LLM,15
+2026-12,50716606,68,skill,LangChain/LlamaIndex,3
+2026-12,50716606,68,skill,MLflow,1
+2026-12,50716606,68,skill,MongoDB,1
+2026-12,50716606,68,skill,OpenAI/Anthropic API,5
+2026-12,50716606,68,skill,Pandas,1
+2026-12,50716606,68,skill,Polars,1
+2026-12,50716606,68,skill,PostgreSQL,16
+2026-12,50716606,68,skill,Prefect,1
+2026-12,50716606,68,skill,PyTorch,3
+2026-12,50716606,68,skill,Python,21
+2026-12,50716606,68,skill,RAG,5
+2026-12,50716606,68,skill,SQL,3
+2026-12,50716606,68,skill,Scala,1
+2026-12,50716606,68,skill,Snowflake,2
+2026-12,50716606,68,skill,Spark,1
+2026-12,50716606,68,skill,Statistiek,1
+2026-12,50716606,68,skill,TensorFlow,1
+2026-12,50716606,68,skill,Terraform,6
+2026-12,50716606,68,skill,Vector DB,2
