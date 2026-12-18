@@ -1180,11 +1180,11 @@ month,thread_id,total_posts,kind,name,n
 2026-11,50338728,228,skill,Vertex AI,1
 2026-11,50338728,228,skill,XGBoost/LightGBM,1
 2026-11,50338728,228,skill,scikit-learn,1
-2026-12,50716606,232,role,_any_data_role,27
+2026-12,50716606,232,role,_any_data_role,26
 2026-12,50716606,232,role,data_analyst,4
 2026-12,50716606,232,role,data_engineer,3
 2026-12,50716606,232,role,data_scientist,7
-2026-12,50716606,232,role,ml_engineer,17
+2026-12,50716606,232,role,ml_engineer,16
 2026-12,50716606,232,skill,AI agents,45
 2026-12,50716606,232,skill,AWS,28
 2026-12,50716606,232,skill,Airflow,1
