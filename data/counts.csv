@@ -1755,3 +1755,34 @@ date,source,country,query,count
 2026-12-23,ats,us,data_engineer,15
 2026-12-23,ats,us,data_scientist,88
 2026-12-23,ats,us,ml_engineer,92
+2026-12-24,adzuna,nl,ai engineer,239
+2026-12-24,adzuna,nl,analytics engineer,29
+2026-12-24,adzuna,nl,bi consultant,15
+2026-12-24,adzuna,nl,bi developer,6
+2026-12-24,adzuna,nl,business intelligence,81
+2026-12-24,adzuna,nl,data analist,181
+2026-12-24,adzuna,nl,data analyst,181
+2026-12-24,adzuna,nl,data engineer,381
+2026-12-24,adzuna,nl,data scientist,112
+2026-12-24,adzuna,nl,machine learning engineer,29
+2026-12-24,adzuna,nl,ml engineer,7
+2026-12-24,adzuna,nl,mlops,6
+2026-12-24,adzuna,nl,power bi,7
+2026-12-24,adzuna,us,ai engineer,19509
+2026-12-24,adzuna,us,analytics engineer,1664
+2026-12-24,adzuna,us,bi developer,274
+2026-12-24,adzuna,us,business intelligence,1128
+2026-12-24,adzuna,us,data analyst,5491
+2026-12-24,adzuna,us,data engineer,17853
+2026-12-24,adzuna,us,data scientist,5579
+2026-12-24,adzuna,us,machine learning engineer,3460
+2026-12-24,adzuna,us,ml engineer,2426
+2026-12-24,adzuna,us,mlops,149
+2026-12-24,adzuna,us,power bi,278
+2026-12-24,ats,nl,data_engineer,4
+2026-12-24,ats,nl,ml_engineer,1
+2026-12-24,ats,us,analytics_engineer,3
+2026-12-24,ats,us,data_analyst,17
+2026-12-24,ats,us,data_engineer,14
+2026-12-24,ats,us,data_scientist,88
+2026-12-24,ats,us,ml_engineer,92
